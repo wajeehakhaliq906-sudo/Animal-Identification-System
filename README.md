@@ -30,7 +30,7 @@ Animal Identification System is a Python-based project that analyzes animal imag
 
 Dataset folder:
 `dataset/raw-img/`
-
+Dataset Link: https://www.kaggle.com/datasets/alessiocorrado99/animals10
 ## 5. Technologies Used
 - Python
 - Pandas
