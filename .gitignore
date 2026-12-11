@@ -1,0 +1,10 @@
+
+# Ignore dataset images
+dataset/raw-img/
+
+# Ignore Python environment
+.venv/
+
+# Ignore cache
+__pycache__/
+*.pyc
