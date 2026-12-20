@@ -1,10 +1,16 @@
+# Large trained models
+models/animal_model.pkl
+models/animal_model_best.pkl
 
-# Ignore dataset images
+# Dataset images
 dataset/raw-img/
 
-# Ignore Python environment
+# Python environment
 .venv/
 
-# Ignore cache
+# Cache
 __pycache__/
 *.pyc
+
+# Temporary author script
+fix_authors.py
