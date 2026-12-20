@@ -1,7 +1,7 @@
 # Large trained models
 models/animal_model.pkl
 models/animal_model_best.pkl
-
+dataset/detection/
 # Dataset images
 dataset/raw-img/
 
@@ -14,3 +14,8 @@ __pycache__/
 
 # Temporary author script
 fix_authors.py
+# Ignore raw dataset images
+dataset/raw-img/
+# Ignore large trained models
+models/animal_model.pkl
+models/animal_model_best.pkl
