@@ -292,7 +292,7 @@ class DataAnalyzer:
         print("Duplicate rows before:", df.duplicated().sum())
 
         df = df.drop_duplicates()
-        df = df.drop_duplicates(subset=["filename"])
+        df = df.drop_duplicates(subset=["animal", "filename"])
 
         df["animal"] = (
             df["animal"].astype("string").str.strip().str.lower()
